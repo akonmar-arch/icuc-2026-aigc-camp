@@ -2,7 +2,9 @@
   Dates, time slots, and course assignments follow the timetable image supplied
   by the user on October 30, 2026. October 11 is a Sunday despite the image's
   Saturday label. The December 12 morning cultural product session follows the
-  user's later correction. Course names retain the latest user-approved wording.
+  user's later correction. The November 28 morning and December 5 afternoon
+  sessions follow the user's subsequent swap. Course names retain the latest
+  user-approved wording.
   Focus topics for Ma Yikai's course and the five literature sessions follow
   plans supplied by the user. Other topics retain the website's suggested outline.
   Instructor deliverables are supporting descriptions; instructors' notices
@@ -177,11 +179,9 @@ window.courseSchedule = [
     "sessions": [
       {
         "time": "09:00–12:00",
-        "course": "music",
-        "focus": "Music visualization with Gemini: festival style",
-        "studentDescription": "Learn about frequency, amplitude, spectra, and prompt structure. Use Gemini to make a festival-style webpage with audio upload, particle effects, and interactive controls.",
-        "studentTask": "Submit an HTML file, a screen recording, and a short creative statement.",
-        "teacherDelivery": "Festival-style webpage demo, prompt templates, and debugging tips."
+        "course": "video",
+        "focus": "Character and scene motion tests; continuity adjustments",
+        "teacherDelivery": "Motion test feedback, continuity checklist, and suggested settings."
       },
       {
         "time": "14:00–17:00",
@@ -203,9 +203,11 @@ window.courseSchedule = [
       },
       {
         "time": "14:00–17:00",
-        "course": "video",
-        "focus": "Character and scene motion tests; continuity adjustments",
-        "teacherDelivery": "Motion test feedback, continuity checklist, and suggested settings."
+        "course": "music",
+        "focus": "Music visualization with Gemini: festival style",
+        "studentDescription": "Learn about frequency, amplitude, spectra, and prompt structure. Use Gemini to make a festival-style webpage with audio upload, particle effects, and interactive controls.",
+        "studentTask": "Submit an HTML file, a screen recording, and a short creative statement.",
+        "teacherDelivery": "Festival-style webpage demo, prompt templates, and debugging tips."
       }
     ]
   },
