@@ -5,6 +5,8 @@
   user's later correction. The November 28 morning and December 5 afternoon
   sessions follow the user's subsequent swap. Course names retain the latest
   user-approved wording.
+  The December 26 morning and January 2 afternoon sessions were exchanged.
+  The January 2 video class moved to the afternoon of January 10.
   Focus topics for Ma Yikai's course and the five literature sessions follow
   plans supplied by the user. Other topics retain the website's suggested outline.
   Instructor deliverables are supporting descriptions; instructors' notices
@@ -255,9 +257,10 @@ window.courseSchedule = [
     "sessions": [
       {
         "time": "09:00–12:00",
-        "course": "agent",
-        "focus": "Agent features, interactive experience, testing, and deployment",
-        "teacherDelivery": "Deployment checklist, functional test sheet, and live debugging feedback."
+        "course": "heritage",
+        "focus": "AI-assisted 3D applications and production",
+        "studentDescription": "Use AI to assist with Blender modeling, lighting, and animation. Turn existing designs into 3D scenes and explore their use in trailers, game assets, or short creative videos.",
+        "teacherDelivery": "AI-assisted 3D workflow, model and scene demos, and milestone exercise feedback."
       },
       {
         "time": "14:00–17:00",
@@ -271,17 +274,10 @@ window.courseSchedule = [
     "date": "2027-01-02",
     "sessions": [
       {
-        "time": "09:00–12:00",
-        "course": "video",
-        "focus": "Final cut, subtitles, image polish, and video export",
-        "teacherDelivery": "Final-cut review, export guidelines, and screening version approval."
-      },
-      {
         "time": "14:00–17:00",
-        "course": "heritage",
-        "focus": "AI-assisted 3D applications and production",
-        "studentDescription": "Use AI to assist with Blender modeling, lighting, and animation. Turn existing designs into 3D scenes and explore their use in trailers, game assets, or short creative videos.",
-        "teacherDelivery": "AI-assisted 3D workflow, model and scene demos, and milestone exercise feedback."
+        "course": "agent",
+        "focus": "Agent features, interactive experience, testing, and deployment",
+        "teacherDelivery": "Deployment checklist, functional test sheet, and live debugging feedback."
       }
     ]
   },
@@ -313,6 +309,12 @@ window.courseSchedule = [
         "studentDescription": "Use Suno, Sponge Music, or Udio to create a score for a scene. Balance dialogue, effects, and music, then make one or two complete animated short-film demos.",
         "studentTask": "Submit the complete demo and identify the assets and tools used.",
         "teacherDelivery": "AI scoring and mixing demo, demo critique, and submission criteria."
+      },
+      {
+        "time": "14:00–17:00",
+        "course": "video",
+        "focus": "Final cut, subtitles, image polish, and video export",
+        "teacherDelivery": "Final-cut review, export guidelines, and screening version approval."
       }
     ]
   }

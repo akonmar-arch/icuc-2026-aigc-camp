@@ -1,5 +1,6 @@
 /*
   日期、时段和课程安排依据用户2026-10-30提供的课程表图片；12月12日上午改为3D数字文博应用，11月28日上午与12月5日下午对调，均按用户后续指示更新。
+  12月26日上午与1月2日下午的课程对调，1月2日上午的视频课移至1月10日下午。
   课程名称沿用网站已确认版本。
   首日2026-10-11实际为周日；图片中的“周六”为星期标注错误。
   马屹锴课程与文献课程五节课的 focus 按用户提供的计划更新；其他课程主题仍沿用网站原建议。
@@ -250,9 +251,10 @@ window.courseSchedule = [
     "sessions": [
       {
         "time": "09:00–12:00",
-        "course": "agent",
-        "focus": "Agent功能、互动体验、测试与部署",
-        "teacherDelivery": "部署检查表、功能测试表和现场调试反馈。"
+        "course": "heritage",
+        "focus": "AI 3D运用与制作",
+        "studentDescription": "学习用AI辅助Blender建模、布光与动画，把已有设计转成3D场景，尝试用于宣传片、游戏素材或趣味视频。",
+        "teacherDelivery": "AI辅助3D制作流程、模型与场景示范、阶段练习反馈。"
       },
       {
         "time": "14:00–17:00",
@@ -266,17 +268,10 @@ window.courseSchedule = [
     "date": "2027-01-02",
     "sessions": [
       {
-        "time": "09:00–12:00",
-        "course": "video",
-        "focus": "终剪、字幕、画面与成片输出",
-        "teacherDelivery": "终剪审核、成片导出规范和展映版本确认。"
-      },
-      {
         "time": "14:00–17:00",
-        "course": "heritage",
-        "focus": "AI 3D运用与制作",
-        "studentDescription": "学习用AI辅助Blender建模、布光与动画，把已有设计转成3D场景，尝试用于宣传片、游戏素材或趣味视频。",
-        "teacherDelivery": "AI辅助3D制作流程、模型与场景示范、阶段练习反馈。"
+        "course": "agent",
+        "focus": "Agent功能、互动体验、测试与部署",
+        "teacherDelivery": "部署检查表、功能测试表和现场调试反馈。"
       }
     ]
   },
@@ -308,6 +303,12 @@ window.courseSchedule = [
         "studentDescription": "用Suno、海绵音乐或Udio为场景生成配乐，调整人声、音效与音乐的比例，合成1—2个完整动画短片Demo。",
         "studentTask": "提交完整Demo，并说明所用素材与工具。",
         "teacherDelivery": "AI配乐与混音示范、Demo点评及提交标准。"
+      },
+      {
+        "time": "14:00–17:00",
+        "course": "video",
+        "focus": "终剪、字幕、画面与成片输出",
+        "teacherDelivery": "终剪审核、成片导出规范和展映版本确认。"
       }
     ]
   }
